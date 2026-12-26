@@ -39,8 +39,6 @@
 
 [![All the Mods 10: To the Sky - 简体中文汉化 · 截图 3](./03-07-oracle-heating-coil.png)](./03-07-oracle-heating-coil.png)
 
-[![All the Mods 10: To the Sky - 简体中文汉化 · 截图 4](./04-05-jei-search.png)](./04-05-jei-search.png)
-
 [![All the Mods 10: To the Sky - 简体中文汉化 · 截图 5](./05-01-menu.png)](./05-01-menu.png)
 
 [![All the Mods 10: To the Sky - 简体中文汉化 · 截图 6](./06-03-middle-quest.png)](./06-03-middle-quest.png)
